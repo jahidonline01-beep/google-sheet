@@ -1,0 +1,59 @@
+name: Build Windows App
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    name: Build Windows EXE
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Debug - List files
+        run: |
+          echo "=== Root files ==="
+          dir
+          if (Test-Path main.tsx) { echo "main.tsx OK" } else { echo "main.tsx MISSING" }
+          if (Test-Path icon.ico) { echo "icon.ico OK" } else { echo "icon.ico MISSING" }
+          if (Test-Path electron-main.cjs) { echo "electron-main.cjs OK" } else { echo "electron-main.cjs MISSING" }
+          if (Test-Path package.json) { echo "package.json OK" } else { echo "package.json MISSING" }
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Typecheck
+        run: npm run lint
+        continue-on-error: true
+
+      - name: Build Web Assets
+        run: npx vite build --base ./
+
+      - name: Build Windows Installer (NSIS + Portable)
+        run: npx electron-builder --win --x64
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Upload Windows Installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: Sheet-AutoFill-Pro-Windows
+          path: |
+            release/*.exe
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: List release folder
+        run: |
+          if (Test-Path release) { dir release } else { echo "No release folder" }
