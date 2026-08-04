@@ -1,0 +1,6 @@
+{
+  "appId": "com.autofill.gsheet",
+  "appName": "Sheet Auto Fill",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

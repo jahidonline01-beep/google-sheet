@@ -1,0 +1,6 @@
+{
+  "name": "Google Sheets Empty Cell Auto-Fill",
+  "description": "Scan Google Sheets by Serial Number, detect empty cells, and auto-fill unsorted raw data matching serial numbers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

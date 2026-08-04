@@ -1,0 +1,141 @@
+export type Language = 'bn' | 'en';
+
+export const translations = {
+  en: {
+    appTitle: 'Sheet Auto-Fill Pro',
+    scanSheet: 'Scan Sheet',
+    scanning: 'Scanning...',
+    sheetConnected: 'Online',
+    sheetDisconnected: 'Offline',
+    langName: 'EN',
+    lightMode: 'Light',
+    darkMode: 'Dark',
+
+    // Card 1: Connection
+    card1Title: 'Sheet Connection',
+    urlPlaceholder: 'Apps Script Web App URL (…/exec)',
+    connectBtn: 'Connect Sheet',
+    connecting: 'Connecting...',
+    loadDemoBtn: 'Load Preview Demo Data',
+    clearDemoBtn: 'Clear Demo Data',
+    demoNotice: 'Preview Mode: Connected to Demo Sheet',
+
+    // Card 2: Column Range
+    card2Title: 'Column Range',
+    serialCol: 'Serial / Listing Column',
+    startCol: 'Start Range Column',
+    endCol: 'End Range Column',
+    emptyCellsCount: 'Empty Cells',
+
+    // Card 3: Live View
+    card3Title: 'Sheet Data',
+    allRows: 'All Rows',
+    hasEmpty: 'Empty Only',
+    filled: 'Filled Only',
+    searchPlaceholder: 'Search serial or cell data...',
+    noData: 'No matching rows found in sheet.',
+    targetBadge: 'Target',
+    emptyCellLabel: 'Empty Cell',
+    quickEditTitle: 'Quick Edit Cell',
+    serialNoLabel: 'Serial:',
+    colLabel: 'Column:',
+    enterValLabel: 'New Cell Value:',
+    saveBtn: 'Save Changes',
+    saving: 'Saving...',
+    closeBtn: 'Close',
+    cancelBtn: 'Cancel',
+
+    // Card 4: Raw Data Inbox
+    card4Title: 'Input',
+    targetCellLabel: 'Target Column:',
+    autoFillFirst: 'Auto First Empty',
+    fillCol: 'Column:',
+    pastePlaceholder: 'Ab1103 | value...',
+    loadSample: 'Insert Sample Data',
+    clearText: 'Clear Input',
+    processBtn: 'Auto-Fill',
+    processing: 'Processing...',
+    linesCount: 'Lines',
+
+    // Card 5: Match Log & Export
+    card5Title: 'Match Log',
+    copyLog: 'Copy Log',
+    copied: 'Copied!',
+    downloadExcel: 'Export Excel (XLSX)',
+    totalRowsMetric: 'Total Sheet Rows',
+    processedMetric: 'Processed Lines',
+    matchedMetric: 'Matched & Updated',
+    emptyMetric: 'Remaining Empty',
+    clearLogs: 'Clear Logs',
+    noLogs: 'No processing log recorded yet.',
+  },
+  bn: {
+    appTitle: 'শীট অটো-ফিল প্রো',
+    scanSheet: 'স্ক্যান শীট',
+    scanning: 'স্ক্যানিং...',
+    sheetConnected: 'অনলাইন',
+    sheetDisconnected: 'অফলাইন',
+    langName: 'বাংলা',
+    lightMode: 'লাইট',
+    darkMode: 'ডার্ক',
+
+    // Card 1: Connection
+    card1Title: 'শীট কানেকশন',
+    urlPlaceholder: 'Apps Script Web App URL (…/exec)',
+    connectBtn: 'কানেক্ট করুন',
+    connecting: 'কানেক্ট হচ্ছে...',
+    loadDemoBtn: 'প্রিভিউ ডেমো ডাটা লোড করুন',
+    clearDemoBtn: 'ডেমো ডাটা সরান',
+    demoNotice: 'প্রিভিউ মোড: ডেমো শীট কানেক্টেড',
+
+    // Card 2: Column Range
+    card2Title: 'কলাম রেঞ্জ',
+    serialCol: 'সিরিয়াল / লিস্টিং কলাম',
+    startCol: 'শুরু রেঞ্জ কলাম',
+    endCol: 'শেষ রেঞ্জ কলাম',
+    emptyCellsCount: 'ফাঁকা ঘর',
+
+    // Card 3: Live View
+    card3Title: 'শীট ডাটা',
+    allRows: 'সকল রো',
+    hasEmpty: 'শুধুই ফাঁকা',
+    filled: 'পূরণকৃত রো',
+    searchPlaceholder: 'সিরিয়াল বা তথ্য সার্চ করুন...',
+    noData: 'শীটে কোনো ম্যাচিং ডাটা পাওয়া যায়নি।',
+    targetBadge: 'টার্গেট',
+    emptyCellLabel: 'ফাঁকা ঘর',
+    quickEditTitle: 'কুইক সেল এডিটর',
+    serialNoLabel: 'সিরিয়াল:',
+    colLabel: 'কলাম:',
+    enterValLabel: 'নতুন সেলের মান:',
+    saveBtn: 'সেভ করুন',
+    saving: 'সেভ হচ্ছে...',
+    closeBtn: 'বন্ধ',
+    cancelBtn: 'বাতিল',
+
+    // Card 4: Raw Data Inbox
+    card4Title: 'ইনপুট',
+    targetCellLabel: 'টার্গেট কলাম:',
+    autoFillFirst: 'অটো প্রথম ফাঁকা',
+    fillCol: 'কলাম:',
+    pastePlaceholder: 'Ab1103 | value...',
+    loadSample: 'স্যাম্পল ডাটা দিন',
+    clearText: 'ক্লিয়ার করুন',
+    processBtn: 'অটো-ফিল',
+    processing: 'প্রসেস হচ্ছে...',
+    linesCount: 'লাইন',
+
+    // Card 5: Match Log & Export
+    card5Title: 'ম্যাচ লগ',
+    copyLog: 'কপি লগ',
+    copied: 'কপি হয়েছে!',
+    downloadExcel: 'এক্সেল ডাউনলোড (XLSX)',
+    totalRowsMetric: 'মোট শীট রো',
+    processedMetric: 'প্রসেসড লাইন',
+    matchedMetric: 'ম্যাচড ও আপডেট',
+    emptyMetric: 'অবশিষ্ট ফাঁকা ঘর',
+    clearLogs: 'লগ মুছুন',
+    noLogs: 'এখনও কোনো প্রসেসিং ইতিহাস রেকর্ড হয়নি।',
+  },
+};
+
